@@ -3,9 +3,10 @@ name: Repository Assistant
 description: Twice-daily issue triage, focused bug fixes, and small improvements for jsmap-pro.
 intent: Keep new issues actionable and deliver small, validated improvements through human-reviewed pull requests.
 on:
-  schedule:
-    - cron: '17 1,13 * * *'
   workflow_dispatch:
+engine:
+  id: copilot
+  model: gpt-5-mini
 permissions:
   contents: read
   issues: read
@@ -22,6 +23,11 @@ tools:
     mode: gh-proxy
     toolsets: [default]
 safe-outputs:
+  staged: true
+  threat-detection:
+    engine:
+      id: copilot
+      model: gpt-5-mini
   add-labels:
     allowed: [bug, documentation, enhancement, question]
     target: '*'

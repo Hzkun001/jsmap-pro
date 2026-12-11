@@ -21,7 +21,7 @@ esac
 binary=$source_dir/jsmap
 if [ -f "$source_dir/go.mod" ] && [ -f "$source_dir/main.go" ]; then
     command -v go >/dev/null 2>&1 || {
-        echo "Building from source requires Go 1.24+. Alternatively, download a release archive." >&2
+        echo "Building from source requires Go 1.26.12+. Alternatively, download a release archive." >&2
         exit 1
     }
     build_dir=$(mktemp -d "${TMPDIR:-/tmp}/jsmap-install.XXXXXX")

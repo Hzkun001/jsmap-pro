@@ -9,7 +9,7 @@ A Go CLI that streams frontend assets, reconstructs exposed source maps, and nor
 [![CI](https://github.com/Hzkun001/jsmap-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/Hzkun001/jsmap-pro/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/Hzkun001/jsmap-pro)](https://github.com/Hzkun001/jsmap-pro/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Go 1.24+](https://img.shields.io/badge/Go-1.24%2B-00ADD8?logo=go)](go.mod)
+[![Go 1.26.12+](https://img.shields.io/badge/Go-1.26.12%2B-00ADD8?logo=go)](go.mod)
 
 **English** · [Bahasa Indonesia](README.id.md)
 
@@ -21,7 +21,7 @@ The command is **`jsmap`**. The repository is named `jsmap-pro`.
 
 ### Install once from source — Linux / macOS
 
-Requires **Go 1.24+** and Git. If you already cloned the repository, start from its directory and skip the first two lines:
+Requires **Go 1.26.12+** and Git. If you already cloned the repository, start from its directory and skip the first two lines:
 
 ```sh
 git clone https://github.com/Hzkun001/jsmap-pro.git
@@ -125,7 +125,7 @@ HAR and directory modes are offline: source maps are read only when present in t
 
 ## Build and contribute
 
-Requires Go **1.24 or later**. This minimum is needed for `os.Root`, which keeps source-map extraction within the output directory.
+Requires Go **1.26.12 or later**. This minimum includes security fixes for the toolchain used to build `jsmap`.
 
 ```sh
 go build -ldflags="-s -w" -o jsmap .

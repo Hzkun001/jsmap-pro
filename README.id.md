@@ -9,7 +9,7 @@ CLI Go untuk memindai aset frontend secara streaming, merekonstruksi source map 
 [![CI](https://github.com/Hzkun001/jsmap-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/Hzkun001/jsmap-pro/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/Hzkun001/jsmap-pro)](https://github.com/Hzkun001/jsmap-pro/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Go 1.24+](https://img.shields.io/badge/Go-1.24%2B-00ADD8?logo=go)](go.mod)
+[![Go 1.26.12+](https://img.shields.io/badge/Go-1.26.12%2B-00ADD8?logo=go)](go.mod)
 
 [English](README.md) · **Bahasa Indonesia**
 
@@ -21,7 +21,7 @@ Nama perintahnya **`jsmap`**. Nama repository tetap `jsmap-pro`.
 
 ### Pasang sekali dari source — Linux / macOS
 
-Memerlukan **Go 1.24+** dan Git. Jika repo sudah di-clone, buka direktorinya lalu lewati dua baris pertama:
+Memerlukan **Go 1.26.12+** dan Git. Jika repo sudah di-clone, buka direktorinya lalu lewati dua baris pertama:
 
 ```sh
 git clone https://github.com/Hzkun001/jsmap-pro.git
@@ -125,7 +125,7 @@ Mode HAR dan direktori berjalan offline: source map hanya dibaca jika tersedia d
 
 ## Build dan kontribusi
 
-Memerlukan Go **1.24 atau lebih baru**. Batas minimum ini diperlukan oleh `os.Root` untuk menjaga ekstraksi source map tetap di dalam direktori output.
+Memerlukan Go **1.26.12 atau lebih baru**. Versi minimum ini mencakup perbaikan keamanan pada toolchain yang dipakai untuk membangun `jsmap`.
 
 ```sh
 go build -ldflags="-s -w" -o jsmap .
