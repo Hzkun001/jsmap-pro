@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 engine:
   id: copilot
-  model: gpt-5-mini
+  model: gpt-5.6-luna
 permissions:
   contents: read
   issues: read
@@ -27,7 +27,7 @@ safe-outputs:
   threat-detection:
     engine:
       id: copilot
-      model: gpt-5-mini
+      model: gpt-5.6-luna
   add-labels:
     allowed: [bug, documentation, enhancement, question]
     target: '*'
