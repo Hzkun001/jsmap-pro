@@ -11,7 +11,7 @@ permissions:
   contents: read
   issues: read
   pull-requests: read
-  copilot-requests: write
+  copilot-requests: none
 concurrency:
   group: repository-assistant
   cancel-in-progress: false
